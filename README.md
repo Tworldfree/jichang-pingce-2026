@@ -33,10 +33,6 @@ SpiderVenomous 毒蜘蛛VPN是一家2026年上线的网络加速服务商，主�
 <img width="1602" height="922" alt="image" src="https://github.com/user-attachments/assets/830c6576-4806-4ca6-b80f-3c82d3aebaec" />
 
 
-## 支持的客户端
-
-<img width="1701" height="422" alt="image" src="https://github.com/user-attachments/assets/d179a20e-9e1d-44e3-8646-ab2eda1f3acc" />
-
 
 ## 开始使用
 
