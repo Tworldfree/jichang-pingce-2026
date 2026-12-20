@@ -43,9 +43,9 @@ SpiderVenomous 毒蜘蛛VPN是一家2026年上线的网络加速服务商，主�
 
 ## 联系我们
 
-- 官网：[https://spiderapp.cc](https://spiderapp.cc)
-- 官方频道：[https://t.me/ingfavpn](https://t.me/ingfavpn)
-- 交流群组：[https://t.me/ingfavip](https://t.me/ingfavip)
+- 官网秘钥：[https://spiderapp.cc](https://spiderapp.cc)
+- TG频道：[https://t.me/ingfavpn](https://t.me/ingfavpn)
+- TG群组：[https://t.me/ingfavip](https://t.me/ingfavip)
 
 ---
 
