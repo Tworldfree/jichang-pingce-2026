@@ -3,7 +3,7 @@
 SpiderVenomous 毒蜘蛛VPN是一家2026年上线的网络加速服务商，主打海外优化中转线路，采用Vless协议，节点覆盖德国、台湾、日本、新加坡、马来西亚及美国等地区。
 提供月付、季付及不限时流量套餐，支持Netflix、Disney+等流媒体，部分套餐支持ChatGPT等AI工具，适合日常上网与影音娱乐。。
 
-**官网：[ https://spiderapp.cc](https://www.jindyun.xyz)**
+**官网：[ https://spiderapp.cc]( https://spiderapp.cc)**
 
 ## 服务特点
 
